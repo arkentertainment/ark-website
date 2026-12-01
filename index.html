@@ -13,7 +13,7 @@
     if (!response.ok) throw new Error('Unable to load website');
     var html = await response.text();
 
-    html = html.replace(/ARK AFRICA/g, 'Ark Entertainment');
+    html = html.replace(/ARK Entertainment/g, 'Ark Entertainment');
     html = html.replace(/©\s*2026\s*Ark Entertainment\.\s*All rights reserved\.[^<]*/g, '© 2026 Ark Entertainment. All rights reserved.');
 
     document.open();
