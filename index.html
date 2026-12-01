@@ -1,147 +1,139 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ark — Awakening Real Knowledge Entertainment</title>
+<title>Ark — Built For The Ones Who Move Culture</title>
+<meta name="description" content="Built for creative liberation. We erase financial barriers for indie artists & labels through transparent royalties & release strategy.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.5}
-a{color:inherit;text-decoration:none}.wrap{max-width:1150px;margin:0 auto;padding:0 20px}
-header{position:fixed;top:0;left:0;right:0;background:rgba(0,0,0,.95);border-bottom:1px solid #222;z-index:99}
-.top{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
-.logo{display:flex;align-items:center;gap:10px;cursor:pointer;line-height:1}.logo img{height:42px;width:auto;max-width:120px;object-fit:contain}.logo-txt{font-weight:900;font-size:26px;letter-spacing:-1px}.logo-txt small{display:block;font-size:9px;letter-spacing:2px;color:#a855f7}
-nav{display:none;gap:18px;font-size:13px;color:#d1d5db}nav a{cursor:pointer}nav a.on,nav a:hover{color:#fff}
-@media(min-width:900px){nav{display:flex}}
-.btn{border:0;cursor:pointer;font-weight:800;border-radius:999px;padding:11px 20px;font-size:14px;white-space:nowrap}.p{background:#7c3aed;color:#fff}.p:hover{background:#a855f7}.o{background:transparent;color:#fff;border:1px solid #444}
-.page{display:none;padding:110px 0 0}.page.active{display:block}
-.eyebrow{color:#a855f7;font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
-h1{font-size:clamp(46px,9vw,88px);line-height:.92;font-weight:900;letter-spacing:-2px;text-transform:uppercase}h1 span{color:#a855f7}
-h2{font-size:clamp(32px,6vw,56px);line-height:.95;font-weight:900;letter-spacing:-1px;text-transform:uppercase;margin-bottom:14px}h2 span{color:#a855f7}
-.sub{color:#d1d5db;max-width:620px;margin:20px 0;font-size:16px}.slogan{border-left:3px solid #a855f7;padding-left:16px;color:#fff;font-size:17px;font-weight:700;max-width:620px;margin:20px 0}
-.row{display:flex;gap:12px;flex-wrap:wrap}.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:22px;font-size:12px;color:#9ca3af}
-.heroimg{margin-top:30px;border-radius:18px;overflow:hidden;border:1px solid #222}.heroimg img{width:100%;height:300px;object-fit:cover;display:block}.heroimg div{padding:12px 16px;font-size:11px;letter-spacing:2px;color:#9ca3af;display:flex;justify-content:space-between}
-/* FIXED MARQUEE - SMOOTH SCROLL */
-.marquee{border-top:1px solid #222;border-bottom:1px solid #222;padding:16px 0;overflow:hidden;background:#050505}
-.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 22s linear infinite}
-.marquee-track span{font-weight:800;font-size:15px;padding:0 22px;white-space:nowrap;color:#e5e7eb}
-.marquee-track span i{color:#a855f7;font-style:normal;margin-right:22px}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section{padding:60px 0}.grid{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:800px){.grid{grid-template-columns:1fr 1fr 1fr}}
-.card{background:#131313;border:1px solid #222;border-radius:16px;padding:24px}.card b{font-size:18px}.card p{color:#9ca3af;font-size:14px;margin-top:6px}
-.num{font-size:52px;font-weight:900;color:#a855f7;line-height:1}.pill{display:inline-block;background:#1a1a1a;border:1px solid #333;border-radius:999px;padding:7px 14px;font-size:13px;margin:4px 4px 0 0}
-/* FIXED PRICING - NO CUT OFF */
-.price{background:linear-gradient(135deg,#1e0f3a,#000);border:1px solid #4c1d95;border-radius:20px;padding:26px;min-height:170px}.split{font-size:56px;font-weight:900;line-height:1.1}
-.fee-table{width:100%;border-collapse:collapse;margin-top:16px;background:#111;border-radius:14px;overflow:hidden}.fee-table td,.fee-table th{padding:14px;border-bottom:1px solid #222;text-align:left;font-size:14px}.fee-table th{color:#a855f7}
-.cta{background:linear-gradient(180deg,#2e1065,#000);border:1px solid #4c1d95;border-radius:24px;padding:48px 24px;text-align:center}
-.faq{border-top:1px solid #222;padding:18px 0;cursor:pointer}.faq p{color:#9ca3af;font-size:14px;margin-top:8px;display:none}.faq.open p{display:block}
-footer{border-top:1px solid #222;padding:40px 0 20px;color:#9ca3af;font-size:13px;margin-top:40px}.fg{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(min-width:800px){.fg{grid-template-columns:2fr 1fr 1fr 1fr}}
-.fg h4{color:#fff;font-size:12px;letter-spacing:1px;margin-bottom:10px}.fg a{display:block;margin-bottom:8px;cursor:pointer}.fg a:hover{color:#fff}
-.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.socials a{background:#1a1a1a;border:1px solid #333;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}.socials a:hover{background:#7c3aed;border-color:#7c3aed;color:#fff}
-.big{font-size:clamp(60px,14vw,110px);font-weight:900;letter-spacing:-4px;color:#a855f7;line-height:.9;margin:30px 0 10px;display:flex;align-items:center;gap:16px}.big img{height:90px;width:auto}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:200;overflow-y:auto;padding:18px}.box{max-width:680px;background:#111;border:1px solid #333;border-radius:18px;margin:28px auto;padding:26px;position:relative}
-.x{position:absolute;top:12px;right:16px;font-size:26px;cursor:pointer}label{display:block;font-size:13px;font-weight:800;margin:15px 0 6px}
-input,select,textarea{width:100%;background:#000;border:1px solid #333;color:#fff;border-radius:10px;padding:13px;font-size:15px}textarea{min-height:80px}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+/* FLOATING PILL HEADER LIKE RAPTURE */
+header{position:fixed;top:12px;left:12px;right:12px;z-index:100}
+.topbar{background:#111;border:1px solid #2a2a2a;border-radius:999px;display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 14px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:8px;cursor:pointer}.logo img{height:32px;width:auto}.logo b{font-size:22px;letter-spacing:-1px}.logo small{display:block;font-size:8px;letter-spacing:2px;color:#a855f7;margin-top:-3px}
+.pillbtn{display:flex;align-items:center;gap:6px;background:#fff;color:#000;border:0;border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;cursor:pointer}.pillbtn span{background:#7c3aed;color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.menu-btn{background:transparent;border:0;color:#fff;font-size:22px;cursor:pointer;padding:6px 10px}
+.purplebtn{background:#7c3aed;color:#fff;border:0;border-radius:999px;padding:14px 22px;font-weight:800;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}.purplebtn:hover{background:#a855f7}
+.whitebtn{background:#fff;color:#000;border:0;border-radius:999px;padding:14px 22px;font-weight:800;font-size:15px;cursor:pointer}
+/* MENU OVERLAY */
+#menu{position:fixed;inset:0;background:#0a0a0a;z-index:200;display:none;padding:20px}#menu.open{display:block}
+#menu .row{display:flex;justify-content:space-between;align-items:center}.m-link{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid #1f1f1f;font-size:26px;font-weight:800;cursor:pointer}.m-link span{color:#555;font-size:14px}
+/* HERO */
+.hero{padding:110px 0 20px}.eyebrow{display:inline-block;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:999px;padding:8px 14px;font-size:11px;letter-spacing:1px;color:#d1d5db;margin-bottom:16px}
+h1{font-size:clamp(48px,11vw,84px);line-height:.92;font-weight:900;letter-spacing:-2px}h1 span{color:#a855f7}
+h2{font-size:clamp(32px,8vw,56px);line-height:.95;font-weight:900;letter-spacing:-1px;margin-bottom:14px}h2 span{color:#a855f7}
+.sub{color:#d1d5db;max-width:600px;margin:18px 0;font-size:16px}.slogan{border-left:3px solid #a855f7;padding-left:14px;font-weight:700;margin:16px 0;max-width:600px}
+.heroimg{border-radius:22px;overflow:hidden;margin-top:22px;border:1px solid #222}.heroimg img{width:100%;height:320px;object-fit:cover;display:block}.heroimg div{padding:12px 14px;font-size:11px;letter-spacing:1px;color:#9ca3af;display:flex;justify-content:space-between}
+/* TICKER */
+.marquee{overflow:hidden;padding:18px 0;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a;margin:28px 0}.track{display:flex;width:max-content;animation:scroll 20s linear infinite}.track span{padding:0 20px;font-weight:800;white-space:nowrap}.track span i{color:#a855f7;font-style:normal;margin-right:20px}@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:52px 0}.card{background:#161616;border:1px solid #262626;border-radius:22px;padding:24px}.card b{font-size:19px}.card p{color:#9ca3af;font-size:14px;margin-top:6px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:800px){.grid{grid-template-columns:1fr 1fr 1fr}.grid2{grid-template-columns:1fr 1fr}}
+.big-num{font-size:56px;font-weight:900;line-height:1}.big-num span{color:#a855f7}
+.tag{display:inline-block;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:999px;padding:8px 14px;font-size:12px;margin-bottom:14px}.tag i{color:#a855f7;font-style:normal;margin-right:6px}
+.list li{list-style:none;padding:10px 0;border-bottom:1px solid #262626;font-size:15px}.list li:before{content:"✓ ";color:#a855f7;font-weight:900}.list.x li:before{content:"✕ ";color:#888}
+.plan{border:1px solid #333}.plan h3{font-size:26px}.price{font-size:44px;font-weight:900}.price small{font-size:16px;color:#9ca3af}
+.faq{border:1px solid #262626;border-radius:16px;padding:18px;margin-bottom:10px;cursor:pointer;background:#111}.faq p{color:#9ca3af;font-size:14px;margin-top:8px;display:none}.faq.open p{display:block}
+.cta{background:linear-gradient(180deg,#2e1065,#000);border:1px solid #4c1d95;border-radius:26px;padding:48px 22px;text-align:center}
+footer{padding:40px 0 20px;border-top:1px solid #222;color:#9ca3af;font-size:13px}.fg{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(min-width:800px){.fg{grid-template-columns:2fr 1fr 1fr 1fr}}
+.fg h4{color:#fff;font-size:12px;margin-bottom:10px}.fg a{display:block;margin-bottom:8px;cursor:pointer}.fg a:hover{color:#fff}
+.socials{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.socials a{background:#1a1a1a;border:1px solid #333;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}.socials a:hover{background:#7c3aed;color:#fff}
+.biglogo{font-size:clamp(70px,18vw,140px);font-weight:900;letter-spacing:-5px;color:#a855f7;line-height:.9;margin:30px 0 10px;display:flex;align-items:center;gap:14px}.biglogo img{height:100px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:300;overflow-y:auto;padding:16px}.box{max-width:680px;background:#111;border:1px solid #333;border-radius:20px;margin:24px auto;padding:26px;position:relative}.x{position:absolute;top:12px;right:16px;font-size:26px;cursor:pointer}
+label{display:block;font-size:13px;font-weight:800;margin:14px 0 6px}input,select,textarea{width:100%;background:#000;border:1px solid #333;color:#fff;border-radius:12px;padding:13px;font-size:15px}textarea{min-height:80px}
 .tgl{display:flex;background:#000;border:1px solid #333;border-radius:999px;padding:4px;gap:4px}.tgl button{flex:1;padding:11px;border-radius:999px;border:0;background:transparent;color:#aaa;font-weight:800;cursor:pointer}.tgl button.on{background:#7c3aed;color:#fff}
-.small{font-size:12px;color:#9ca3af;margin-top:10px}.legal h3{margin:18px 0 8px}.legal p,.legal li{color:#d1d5db;font-size:14px}.legal ul{padding-left:18px}
-.dash-stat{background:#1a0f2e;border:1px solid #4c1d95;border-radius:16px;padding:20px}.dash-stat b{font-size:28px}
+.small{font-size:12px;color:#9ca3af;margin-top:10px}.legal h3{margin:16px 0 8px}.legal p,.legal li{color:#d1d5db;font-size:14px}.legal ul{padding-left:18px}
+.page{display:none}.page.active{display:block}.roster-img{border-radius:20px;overflow:hidden}.roster-img img{width:100%;height:260px;object-fit:cover;display:block}.roster-img div{padding:14px;background:#141414}
+.dash{background:#1a0f2e;border:1px solid #4c1d95;border-radius:18px;padding:20px}
 </style></head><body>
 
-<header><div class="wrap top">
-<div class="logo" onclick="go('home')"><img src="logo.png" alt="ARK" onerror="this.style.display='none'"><div class="logo-txt">ARK<small>AWAKENING REAL KNOWLEDGE</small></div></div>
-<nav><a id="n-home" onclick="go('home')">Home</a><a id="n-distribution" onclick="go('distribution')">Distribution</a><a id="n-publishing" onclick="go('publishing')">Publishing</a><a id="n-services" onclick="go('services')">Services</a><a id="n-pricing" onclick="go('pricing')">Pricing</a><a id="n-about" onclick="go('about')">About</a><a id="n-dashboard" onclick="go('dashboard')" style="display:none">Dashboard</a></nav>
-<div class="row"><button class="btn o" id="loginBtn" onclick="openM('loginM')">Log in</button><button class="btn p" onclick="go('apply')">Apply →</button></div>
-</div></header>
+<!-- FLOATING HEADER -->
+<header><div class="topbar"><div class="logo" onclick="showPage('home')"><img src="logo.png" onerror="this.style.display='none'"><div><b>ARK</b><small>AWAKENING REAL KNOWLEDGE</small></div></div><div style="display:flex;gap:8px;align-items:center"><button class="pillbtn" onclick="showPage('apply')">Apply <span>→</span></button><button class="menu-btn" onclick="toggleMenu(true)">☰</button></div></div></header>
 
-<!-- HOME -->
-<div id="pg-home" class="page active"><div class="wrap">
-<div class="eyebrow">Independent Music Distribution • South Africa</div>
-<h1>Built for the<br>ones who move<br><span>culture.</span></h1>
+<!-- MENU -->
+<div id="menu"><div class="row"><div class="logo"><b>ARK</b></div><button class="menu-btn" onclick="toggleMenu(false)">✕</button></div>
+<div class="m-link" onclick="goMenu('distribution')">Distribution <span>01</span></div>
+<div class="m-link" onclick="goMenu('publishing')">Publishing <span>02</span></div>
+<div class="m-link" onclick="goMenu('services')">Services <span>03</span></div>
+<div class="m-link" onclick="goMenu('pricing')">Pricing <span>04</span></div>
+<div class="m-link" onclick="goMenu('about')">About <span>05</span></div>
+<div class="m-link" onclick="goMenu('apply')">Apply To Join <span>06</span></div>
+<div style="display:flex;gap:10px;margin-top:22px"><button class="pillbtn" style="background:#222;color:#fff" onclick="openM('loginM')">Log in</button><button class="purplebtn" onclick="goMenu('apply')">Apply →</button></div></div>
+
+<!-- HOME - LIKE RAPTURE SCROLL -->
+<div id="pg-home" class="page active">
+<div class="wrap hero">
+<span class="eyebrow">INDEPENDENT MUSIC DISTRIBUTION</span>
+<h1>Built for the<br>ones who<br>move <span>culture.</span></h1>
 <p class="slogan">Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.</p>
 <p class="sub">Unlimited releases and 80% of your streaming royalties, delivered to Spotify, Apple Music, Boomplay, TikTok, YouTube Music and more.</p>
-<div class="row"><button class="btn p" onclick="go('apply')">Apply To Join →</button><button class="btn o" onclick="go('pricing')">See The Split</button></div>
-<div class="meta"><span>✓ 100% YOUR MASTERS</span><span>✓ NO SIGN-UP FEE</span><span>✓ NO HIDDEN FEES</span><span>✓ MONTHLY PAYOUTS</span></div>
+<button class="purplebtn" onclick="showPage('apply')">Apply To Join →</button>
 <div class="heroimg"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&q=80"><div><span>MADE HERE. PLAYED EVERYWHERE.</span><span>ARK • SOUTH AFRICA</span></div></div>
-<div style="margin-top:22px"><div class="eyebrow">Follow The Sound</div><div class="socials"><a href="https://www.instagram.com/arkentertainment_distribution" target="_blank">Instagram ↗</a><a href="https://www.facebook.com/share/1J95SZpxRh/" target="_blank">Facebook ↗</a><a href="https://x.com/arkent_dist" target="_blank">X ↗</a><a href="https://www.tiktok.com/@arkentertainment_dist" target="_blank">TikTok ↗</a><a href="https://youtube.com/@arkentertainment_distribution?si=qK3xibEauu-Fyqm3" target="_blank">YouTube ↗</a></div></div>
-</div>
-<!-- FIXED DSP TICKER -->
-<div class="marquee"><div class="marquee-track" id="ticker"></div></div>
-<section><div class="wrap"><div class="grid"><div class="card"><div class="num">450+</div><b>Stores & Platforms</b><p>Every major DSP, delivered in one release.</p></div><div class="card"><div class="num">220+</div><b>Publishing Countries</b><p>Your songs collected across the world.</p></div><div class="card"><div class="num">100%</div><b>Masters Owned By You</b><p>We never take your masters. Ever.</p></div></div></div></section>
 </div>
 
-<!-- DISTRIBUTION -->
-<div id="pg-distribution" class="page"><div class="wrap">
-<div class="eyebrow">Worldwide Music Distribution</div>
-<h1>Local<br>Sound.<br><span>Global<br>Reach.</span></h1>
-<p class="slogan">Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.</p>
-<p class="sub">Your music shouldn't stop at the border. Ark takes your releases to the platforms your fans already use — while your ownership stays right here with you.</p>
-<div class="row"><button class="btn p" onclick="go('apply')">Distribute With Ark →</button></div>
-<div class="heroimg"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=1200&q=80"><div><span>MADE HERE. PLAYED EVERYWHERE.</span><span>450+ STORES</span></div></div>
-</div><section><div class="wrap"><div class="eyebrow">Your Music. Where Fans Listen.</div><h2>Every Major<br>Stage. One<br>Release.</h2><p class="sub">Upload once. We deliver everywhere.</p><div><span class="pill">Spotify</span><span class="pill">Apple Music</span><span class="pill">Boomplay</span><span class="pill">TikTok</span><span class="pill">YouTube Music</span><span class="pill">Deezer</span><span class="pill">Tidal</span><span class="pill">Audiomack</span></div>
-<br><div class="grid"><div class="card"><b>Upload</b><p>Add your release, artwork and credits.</p></div><div class="card"><b>We Deliver</b><p>To Spotify, Apple Music, Boomplay, TikTok and 450+ stores.</p></div><div class="card"><b>You Get Paid</b><p>Track every stream. Monthly payouts.</p></div></div></div></section>
-<section><div class="wrap"><div class="cta"><h2>Put Your Next<br>Release On The Map.</h2><br><button class="btn p" onclick="go('apply')">Apply To Join →</button></div></div></section></div>
+<div class="marquee"><div class="track" id="ticker"></div></div>
 
-<!-- PUBLISHING -->
-<div id="pg-publishing" class="page"><div class="wrap">
-<div class="eyebrow">Music Publishing</div>
-<h1>Your Songs.<br><span>Further.</span></h1>
-<p class="sub">The composition behind every recording deserves global reach. Ark connects your publishing story to 220+ countries while you stay in control of your work.</p>
-<div class="row"><button class="btn p" onclick="go('apply')">Apply To Join →</button></div>
-<div class="heroimg"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200&q=80"><div><span>220+ COUNTRIES OF PUBLISHING REACH</span><span>ARK PUBLISHING</span></div></div>
-</div><section><div class="wrap"><h2>Look After<br>The Song<br>Behind The Sound.</h2><div class="grid"><div class="card"><b>Your Compositions</b><p>A proper record of the songs and writers behind your catalogue.</p></div><div class="card"><b>International Reach</b><p>Publishing administration across 220+ countries.</p></div><div class="card"><b>One Artist Story</b><p>Recordings and compositions together, without losing ownership.</p></div></div></div></section>
-<section><div class="wrap"><div class="cta"><h2>Let Your<br>Songwriting Travel.</h2><br><button class="btn p" onclick="go('apply')">Apply To Join →</button></div></div></section></div>
-
-<!-- SERVICES -->
-<div id="pg-services" class="page"><div class="wrap">
-<div class="eyebrow">Artist Services</div>
-<h1>Everything<br>Around The<br><span>Music.</span></h1>
-<p class="sub">Release support, global delivery, publishing reach and clear royalties — built to help independent artists move with confidence.</p>
-<div class="row"><button class="btn p" onclick="go('apply')">Apply To Join →</button></div>
-</div><section><div class="wrap"><div class="grid">
-<div class="card"><b>01 • Unlimited Releases</b><p>Put out as much music as you want. No per-release fees.</p></div>
-<div class="card"><b>02 • Distribution & Publishing</b><p>Your recordings + your songs, delivered everywhere.</p></div>
-<div class="card"><b>03 • Transparent Royalties</b><p>Clear 80/20 split. Monthly payouts.</p></div>
-<div class="card"><b>04 • South African Support</b><p>A homegrown team that understands your sound.</p></div>
-<div class="card"><b>05 • Artist Dashboard</b><p>Your catalogue, releases and earnings in one place. Calculator lives inside the dashboard for logged-in artists only.</p></div>
-<div class="card"><b>06 • Label Support</b><p>Manage multiple artists, splits and catalogues under one label account.</p></div>
-</div></div></section>
-<section><div class="wrap"><div class="cta"><h2>Build Your<br>Catalogue On<br>Your Terms.</h2><br><button class="btn p" onclick="go('apply')">Apply To Join →</button></div></div></section></div>
-
-<!-- PRICING - FIXED FEES -->
-<div id="pg-pricing" class="page"><div class="wrap">
-<div class="eyebrow">Pricing & Royalties • No Hidden Fees</div>
-<h1>Simple<br>Split.<br><span>Serious<br>Respect.</span></h1>
-<p class="sub">One clear deal. No sign-up fee. No per-release fee. No hidden fee. Ark earns only when your music earns — and you always keep the larger share.</p>
-</div><section><div class="wrap"><div class="grid"><div class="price"><div class="split">R0</div><b>To Join</b><p class="small">Applying costs R0. Forever.</p></div><div class="price"><div class="split">80%</div><b>Royalties To You</b><p class="small">You keep 80%. Ark keeps 20%.</p></div><div class="price"><div class="split">100%</div><b>Masters To You</b><p class="small">Your recordings remain your property.</p></div></div>
-<table class="fee-table"><tr><th>What</th><th>Ark Fee</th><th>You Keep</th></tr>
-<tr><td>Sign-up fee</td><td><b style="color:#a855f7">R0</b></td><td>—</td></tr>
-<tr><td>Per-release fee</td><td><b style="color:#a855f7">R0</b></td><td>—</td></tr>
-<tr><td>Hidden fees</td><td><b style="color:#a855f7">R0 — None</b></td><td>—</td></tr>
-<tr><td>Streaming royalties</td><td>20%</td><td><b>80%</b></td></tr>
-<tr><td>Masters ownership</td><td>0%</td><td><b>100%</b></td></tr></table>
-<p class="small" style="margin-top:14px">Example: If your music earns R1,000 — you keep R800, Ark keeps R200. If it earns R0, you pay R0.</p></div></section>
-<section><div class="wrap"><h2>Straight Answers.</h2>
-<div class="faq" onclick="this.classList.toggle('open')"><b>What does it cost to join Ark? +</b><p>Nothing. Applying is free. No sign-up fee. No per-release fee.</p></div>
-<div class="faq" onclick="this.classList.toggle('open')"><b>Do I give up ownership of my masters? +</b><p>No. You keep 100% of your masters.</p></div>
-<div class="faq" onclick="this.classList.toggle('open')"><b>Are there any hidden fees? +</b><p>No. The table above is the whole deal. R0 + 80/20.</p></div>
-<div class="faq" onclick="this.classList.toggle('open')"><b>How does the R1,000 example work? +</b><p>You get R800, Ark gets R200.</p></div>
+<section><div class="wrap"><span class="tag"><i>●</i> WHY ARK</span><h2>Ark is a distributor,<br>not a label.</h2><p class="sub" style="font-size:19px;color:#fff">You keep your masters, your publishing and <b style="color:#a855f7">80% of your streaming royalties.</b> We move the music to every major store and hand you what it earns.</p>
+<div class="grid"><div class="card"><div class="big-num">450<span>+</span></div><b>Stores & Platforms</b><p>Every major DSP in one release.</p></div><div class="card"><div class="big-num">220<span>+</span></div><b>Publishing Countries</b><p>Your songs collected worldwide.</p></div><div class="card"><div class="big-num">100<span>%</span></div><b>Masters Owned By You</b><p>We never take your masters. Ever.</p></div></div>
 </div></section>
-<section><div class="wrap"><div class="cta"><h2>Keep More Of What<br>Your Music Earns.</h2><br><button class="btn p" onclick="go('apply')">Apply To Join →</button></div></div></section></div>
 
-<!-- ABOUT -->
-<div id="pg-about" class="page"><div class="wrap">
-<div class="eyebrow">Ark Entertainment • Founded In South Africa</div>
-<h1>Built For<br>Creative<br><span>Liberation.</span></h1>
-<p class="slogan">Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.</p>
-<p class="sub">Ark means Awakening Real Knowledge Entertainment. We are a South African music distribution company helping artists build global catalogues without giving up ownership.</p>
-<div class="row"><button class="btn p" onclick="go('apply')">Apply To Join →</button></div>
-<div class="heroimg"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1200&q=80"><div><span>SOUTH AFRICA • INDEPENDENT BY DESIGN</span><span>ARK</span></div></div>
-</div><section><div class="wrap"><h2>The Artist<br>Should Hold<br>The Pen —<br>And The Masters.</h2><div class="grid"><div class="card"><b>South African</b><p>Built here, for here — with a global view.</p></div><div class="card"><b>Artist-Owned Mindset</b><p>Ownership stays with the creator. Always.</p></div><div class="card"><b>Culture First</b><p>Built for the movement, not just the market.</p></div></div></div></section>
-<section><div class="wrap"><div class="cta"><h2>Ready To Release<br>Your Music?</h2><br><button class="btn p" onclick="go('apply')">Apply To Join →</button></div></div></section></div>
+<section><div class="wrap"><span class="tag"><i>●</i> SOUND FAMILIAR?</span><h2>Independent<br>shouldn't mean<br>on your own.</h2>
+<div class="grid grid2"><div class="card"><b>Going it alone</b><ul class="list x"><li>Releases stuck waiting to go live</li><li>Royalties you can't trace</li><li>Losing your streams when you switch distributor</li><li>Nobody to ask when something breaks</li><li>Handing over a cut of what your music earns</li></ul></div>
+<div class="card" style="border-color:#4c1d95;background:#1a0f2e"><b>With Ark</b><ul class="list"><li>Most releases live within 24-48 hours</li><li>Every stream and payout in one dashboard</li><li>Migrate with your streaming history intact</li><li>Support that answers — support@arkentertainment.co.za</li><li>Keep 80% of your streaming royalties</li><li>Keep 100% of your masters</li></ul></div></div>
+</div></section>
 
-<!-- APPLY -->
-<div id="pg-apply" class="page"><div class="wrap">
-<div class="eyebrow">Applications • No Sign-Up Fee</div>
-<h1>Your Sound.<br><span>Your Move.</span></h1>
-<p class="sub">Ark is for artists ready to build something they own. Tell us who you are, share your music and show us where you want to go.</p>
-</div><section><div class="wrap"><div class="card" style="padding:28px">
-<h2 style="font-size:28px">Apply Now</h2>
+<section><div class="wrap"><span class="tag"><i>●</i> WHAT WE DO</span><h2>Everything your<br>music needs<br>to move.</h2>
+<div class="card"><span class="tag">01 • DISTRIBUTION</span><h2 style="font-size:28px">Self-serve distribution</h2><p>Release unlimited music to 450+ stores and keep 80% of your streaming royalties. From R0 to join.</p><br><button class="whitebtn" onclick="showPage('distribution')">Explore distribution →</button></div><br>
+<div class="card"><span class="tag">02 • PUBLISHING</span><h2 style="font-size:28px">Publishing administration</h2><p>Collect the publishing royalties your songs earn worldwide, through 220+ countries.</p><br><button class="whitebtn" onclick="showPage('publishing')">Explore publishing →</button></div><br>
+<div class="card"><span class="tag">03 • ARTIST & LABEL SERVICES</span><h2 style="font-size:28px">Ark Elite & Pro partnerships</h2><p>Ark Elite and Pro are invite-only partnerships for artists and labels ready to go further. Hands-on, fully managed, and deliberately selective.</p><br><button class="whitebtn" onclick="showPage('services')">Explore services →</button></div>
+</div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> HOW IT WORKS</span><h2>From upload<br>to payout.</h2>
+<div class="card"><b>01 • Upload</b><p>Add your release, artwork and credits in your dashboard.</p></div><br><div class="card"><b>02 • We deliver</b><p>Ark sends it to Spotify, Apple Music, TikTok, Boomplay, YouTube Music and 450+ stores.</p></div><br><div class="card"><b>03 • You get paid</b><p>Track every stream and withdraw in your local currency, with no minimum hold.</p></div>
+</div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> THE ROSTER</span><h2>Artists building<br>futures.</h2><p class="sub">Your roster starts here. The first Ark artists will be featured here — this space is waiting for you.</p>
+<div class="grid"><div class="roster-img"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=800&q=80"><div><b>Your Name Here</b><p style="color:#9ca3af;font-size:13px">Next Ark Artist • South Africa</p></div></div><div class="roster-img"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=800&q=80"><div><b>Your Label Here</b><p style="color:#9ca3af;font-size:13px">Next Ark Label • Johannesburg</p></div></div><div class="roster-img"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800&q=80"><div><b>Your Sound Here</b><p style="color:#9ca3af;font-size:13px">Apply today • Ark Roster</p></div></div></div>
+</div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> ON THE GROUND</span><h2>From Johannesburg<br>to the world.</h2><p class="sub">South African roots. Global reach. Built here, for here — with the world listening.</p>
+<div class="grid"><div class="card"><b>N°01 • Johannesburg</b><p>SOUTH AFRICA — Home of Ark.</p></div><div class="card"><b>N°02 • Cape Town</b><p>SOUTH AFRICA</p></div><div class="card"><b>N°03 • Durban</b><p>SOUTH AFRICA</p></div><div class="card"><b>N°04 • Pretoria</b><p>SOUTH AFRICA</p></div><div class="card"><b>N°05 • Worldwide</b><p>450+ STORES • 220+ COUNTRIES</p></div><div class="card"><b>N°06 • Your City</b><p>WHERE YOU ARE — Apply and put it on the map.</p></div></div>
+</div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> WHY CHOOSE US</span><h2>Why artists<br>choose Ark.</h2>
+<div class="card"><b>Your masters stay yours</b><p>We distribute your music. You keep your rights and your publishing.</p></div><br><div class="card"><b>Unlimited releases</b><p>Put out as much music as you want, as often as you want.</p></div><br><div class="card"><b>No hidden fees</b><p>R0 to join. R0 per release. R0 hidden fees. What you see is what you pay — R0.</p></div><br><div class="card"><b>Paid in your currency</b><p>Withdraw in ZAR, USD and more, with no minimum hold.</p></div><br><div class="card"><b>Publishing in 220 countries</b><p>Collect the songwriting royalties your music earns worldwide.</p></div><br><div class="card"><b>ISRC & UPC codes included</b><p>Bring your own codes, or use ours at no extra charge.</p></div>
+</div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> FOR ARTISTS</span><h2>You make it.<br>You own it.<br><span>You get paid for it.</span></h2><p class="sub">One account. Unlimited releases. 80% royalties. One dashboard for everything.</p><button class="purplebtn" onclick="showPage('apply')">Apply as Artist →</button></div></section>
+<section><div class="wrap"><div class="card" style="background:#7c3aed;border-color:#7c3aed"><span style="font-size:12px;letter-spacing:1px">FOR LABELS</span><h2 style="font-size:32px">The roster, the splits, the receipts. One console.</h2><p style="color:#fff">Multiple artist profiles, label-level analytics and unlimited releases on one account.</p><br><button class="whitebtn" onclick="showPage('apply')">Apply as Label →</button></div></div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> PLANS</span><h2>A plan for every<br>stage of your career.</h2>
+<div class="card plan"><h3>Ark Launch</h3><div class="price">R0 <small>/ to join</small></div><p>For independent artists ready to take control.</p><ul class="list"><li>Unlimited releases</li><li>80% of your streaming royalties</li><li>Global distribution</li><li>Advanced analytics</li><li>Publishing access</li><li>ISRC & UPC codes</li><li>Catalog management</li><li>No hidden fees</li></ul><br><button class="purplebtn" style="width:100%;justify-content:center" onclick="showPage('apply')">Apply Now →</button></div><br>
+<div class="card"><h3>Ark Elite</h3><p><b>Invite only</b> — The stepping stone. When we see trajectory, we reach out.</p><ul class="list"><li>Dedicated contact</li><li>Custom partnership</li><li>Publishing support</li><li>Pathway to Pro</li></ul></div><br>
+<div class="card"><h3>Ark Pro</h3><p><b>Invite only</b> — The full partnership. For the artists we go all in with.</p><ul class="list"><li>Dedicated Label Manager</li><li>Fully managed distribution</li><li>Music video delivery</li><li>Merch integration</li><li>DSP relations</li><li>The Ark Network</li></ul></div>
+</div></section>
+
+<section><div class="wrap"><span class="tag"><i>●</i> FAQ</span><h2>Questions?<br>Answered.</h2>
+<div class="faq" onclick="this.classList.toggle('open')"><b>How do I get paid — and in what currency? +</b><p>Monthly payouts in ZAR, USD and more. Track every stream in your dashboard. No minimum hold.</p></div>
+<div class="faq" onclick="this.classList.toggle('open')"><b>Do I keep my masters? +</b><p>Yes. 100%. Always. Ark never takes your masters.</p></div>
+<div class="faq" onclick="this.classList.toggle('open')"><b>How fast can my music go live? +</b><p>Most releases go live within 24-48 hours after approval.</p></div>
+<div class="faq" onclick="this.classList.toggle('open')"><b>Can I migrate from my previous distributor? +</b><p>Yes. Migrate with your streaming history intact. We help you move without losing streams.</p></div>
+<div class="faq" onclick="this.classList.toggle('open')"><b>What does it cost? +</b><p>R0 to join. R0 per release. No hidden fees. We keep 20% only when your music earns, you keep 80%.</p></div>
+<p class="small">Still have questions? Email support@arkentertainment.co.za</p>
+</div></section>
+
+<section><div class="wrap"><div class="cta"><span class="tag">YOUR TURN</span><h2>The new era.<br>It's here.</h2><p class="sub" style="margin:14px auto">Ark Launch is R0 to join, with unlimited releases, and you keep 80% of your streaming royalties.</p><button class="purplebtn" onclick="showPage('apply')">Apply To Join →</button><p class="small" style="color:#d1d5db">Or read the prices first — Pricing page in menu</p></div></div></section>
+</div>
+
+<!-- OTHER PAGES - SHORT, SAME STYLE -->
+<div id="pg-distribution" class="page"><div class="wrap hero"><span class="eyebrow">DISTRIBUTION</span><h1>Local Sound.<br><span>Global Reach.</span></h1><p class="slogan">Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.</p><p class="sub">Upload once. We deliver to Spotify, Apple Music, Boomplay, TikTok, YouTube Music and 450+ stores.</p><button class="purplebtn" onclick="showPage('apply')">Distribute With Ark →</button><div class="heroimg"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=1200&q=80"><div><span>MADE HERE. PLAYED EVERYWHERE.</span><span>450+ STORES</span></div></div></div><section><div class="wrap"><h2>Every Major Stage.<br>One Release.</h2><div class="grid"><div class="card"><b>01 Upload</b><p>Add release, artwork, credits.</p></div><div class="card"><b>02 We Deliver</b><p>To 450+ stores.</p></div><div class="card"><b>03 You Get Paid</b><p>Monthly payouts. 80% to you.</p></div></div></div></section></div>
+
+<div id="pg-publishing" class="page"><div class="wrap hero"><span class="eyebrow">PUBLISHING</span><h1>Your Songs.<br><span>Further.</span></h1><p class="sub">Your song earns every time it's used. Are you collecting all of it? Most artists focus on streams. Every play, broadcast and performance also generates publishing royalties.</p><button class="purplebtn" onclick="showPage('apply')">Apply To Join →</button><div class="heroimg"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200&q=80"><div><span>220+ COUNTRIES</span><span>ARK PUBLISHING</span></div></div></div><section><div class="wrap"><h2>Used anywhere,<br>owed something.</h2><div class="card"><b>01 Performance royalties</b><p>Every public performance, broadcast and stream of your composition.</p></div><br><div class="card"><b>02 Mechanical royalties</b><p>Every stream generates mechanical royalties on top of master revenue.</p></div><br><div class="card"><b>03 Neighbouring rights</b><p>As performer, you earn when recordings are broadcast on radio, TV or public spaces.</p></div><br><div class="card"><b>04 Sync licensing — Coming Soon</b><p>When your music is placed in film, TV, advert or game.</p></div></div></section></div>
+
+<div id="pg-services" class="page"><div class="wrap hero"><span class="eyebrow">ARTIST SERVICES</span><h1>Everything<br>Around The<br><span>Music.</span></h1><p class="sub">Release support, global delivery, publishing reach and clear royalties.</p><button class="purplebtn" onclick="showPage('apply')">Apply To Join →</button></div><section><div class="wrap"><div class="grid"><div class="card"><b>01 Unlimited Releases</b><p>No per-release fees.</p></div><div class="card"><b>02 Distribution & Publishing</b><p>Recordings + songs, everywhere.</p></div><div class="card"><b>03 Transparent Royalties</b><p>80/20. Monthly payouts.</p></div><div class="card"><b>04 SA Support</b><p>Homegrown team.</p></div><div class="card"><b>05 Artist Dashboard</b><p>Calculator inside dashboard for logged-in artists only.</p></div><div class="card"><b>06 Label Support</b><p>Multiple artists, one console.</p></div></div></div></section></div>
+
+<div id="pg-pricing" class="page"><div class="wrap hero"><span class="eyebrow">PRICING & ROYALTIES • NO HIDDEN FEES</span><h1>Simple Split.<br><span>Serious Respect.</span></h1><p class="sub">One clear deal. R0 to join. No hidden fees. Ark earns only when your music earns.</p></div><section><div class="wrap"><div class="grid"><div class="card plan"><div class="price">R0</div><b>To Join</b><p>Applying costs R0.</p></div><div class="card plan"><div class="price">80%</div><b>Royalties To You</b><p>You keep 80%. Ark keeps 20%.</p></div><div class="card plan"><div class="price">100%</div><b>Masters To You</b><p>Your property.</p></div></div><br><div class="card"><b>FEE TABLE — THE WHOLE DEAL</b><p>Sign-up fee: R0<br>Per-release fee: R0<br>Hidden fees: R0 — None<br>Streaming royalties: You 80% / Ark 20%<br>Masters: You 100%</p><p class="small">Example: Music earns R1,000 → You R800, Ark R200. Earns R0 → You pay R0.</p></div></div></section></div>
+
+<div id="pg-about" class="page"><div class="wrap hero"><span class="eyebrow">ARK • FOUNDED IN SOUTH AFRICA</span><h1>Built For<br>Creative<br><span>Liberation.</span></h1><p class="slogan">Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.</p><p class="sub">Ark means Awakening Real Knowledge Entertainment. South African distribution for independent artists and labels.</p><button class="purplebtn" onclick="showPage('apply')">Apply To Join →</button><div class="heroimg"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1200&q=80"><div><span>SOUTH AFRICA • INDEPENDENT BY DESIGN</span><span>ARK</span></div></div></div><section><div class="wrap"><h2>The Artist Should<br>Hold The Pen —<br>And The Masters.</h2><div class="grid"><div class="card"><b>South African</b><p>Built here, for here.</p></div><div class="card"><b>Artist-Owned</b><p>Ownership stays with creator.</p></div><div class="card"><b>Culture First</b><p>Built for the movement.</p></div></div></div></section></div>
+
+<div id="pg-apply" class="page"><div class="wrap hero"><span class="eyebrow">APPLICATIONS • NO SIGN-UP FEE</span><h1>Your Sound.<br><span>Your Move.</span></h1><p class="sub">Tell us who you are, share your music and show us where you want to go. Reviewed by people, in 2-3 working days.</p></div><section><div class="wrap"><div class="card" style="padding:26px"><h2 style="font-size:28px">Apply Now</h2>
 <form id="applyForm">
 <label>I am applying as:</label><div class="tgl"><button type="button" id="bA" class="on" onclick="setT('Artist')">🎤 Artist</button><button type="button" id="bL" onclick="setT('Label')">🏷️ Label</button></div><input type="hidden" id="appType" value="Artist">
 <label>Stage Name *</label><input id="f_stage" required placeholder="e.g. Young Ark">
@@ -151,70 +143,48 @@ input,select,textarea{width:100%;background:#000;border:1px solid #333;color:#ff
 <label>Most Active Social Media Platform Link *</label><input id="f_social" required placeholder="https://instagram.com/yourname">
 <label>Spotify or YouTube Link (if available)</label><input id="f_music" placeholder="Spotify or YouTube link">
 <label>Monthly Listeners *</label><select id="f_list" required><option value="">Select range</option><option>0 - 1,000</option><option>1,000 - 10,000</option><option>10,000 - 100,000</option><option>100,000+</option></select>
-<div id="labelF" style="display:none;border-top:1px solid #333;margin-top:18px;padding-top:6px">
-<label>Label Name</label><input id="f_labelname" placeholder="Your label name">
-<label>How many artists are on the label? *</label><input id="f_count" type="number" min="1" placeholder="e.g. 5">
-<label>Most Streamed / Most Active Artist *</label><input id="f_top" placeholder="Artist name + link">
-</div>
+<div id="labelF" style="display:none;border-top:1px solid #333;margin-top:18px;padding-top:6px"><label>Label Name</label><input id="f_labelname" placeholder="Your label name"><label>How many artists are on the label? *</label><input id="f_count" type="number" min="1" placeholder="e.g. 5"><label>Most Streamed / Most Active Artist *</label><input id="f_top" placeholder="Artist name + link"></div>
 <label>Tell us about your music / vision</label><textarea id="f_msg" placeholder="Genre, where you are from, what you want to release next..."></textarea>
-<label><input type="checkbox" required style="width:auto"> I agree to the Terms of Service and Privacy Policy</label>
-<button class="btn p" type="submit" style="width:100%;margin-top:16px;padding:15px">Submit Application →</button>
-<p class="small" id="applyDone" style="display:none;color:#a855f7;font-weight:800">✅ Application ready! It will open your email app — press Send to send it to Ark.</p>
+<label><input type="checkbox" required style="width:auto"> I agree to Terms & Privacy</label>
+<button class="purplebtn" type="submit" style="width:100%;justify-content:center;margin-top:16px">Submit Application →</button>
+<p class="small" id="applyDone" style="display:none;color:#a855f7;font-weight:800">✅ Ready! Your email app will open — press Send.</p>
 </form></div></div></section></div>
 
-<!-- DASHBOARD / BACKEND -->
-<div id="pg-dashboard" class="page"><div class="wrap">
-<div class="eyebrow">Artist Backend • Logged In</div>
-<h1>Welcome Back,<br><span id="dashName">Artist.</span></h1>
-<p class="sub">This is your backend. Only logged-in artists see this. Calculator, royalties and releases live here — NOT on the public site.</p>
-<div class="grid"><div class="dash-stat"><div class="eyebrow">Total Earnings</div><b id="dashEarn">R0</b><p class="small">80% share • Updated monthly</p></div><div class="dash-stat"><div class="eyebrow">Total Streams</div><b id="dashStreams">0</b><p class="small">Across all stores</p></div><div class="dash-stat"><div class="eyebrow">Releases</div><b id="dashReleases">0</b><p class="small">Live + upcoming</p></div></div>
-</div><section><div class="wrap"><div class="card"><h2 style="font-size:26px">Royalty Calculator <span style="font-size:14px;color:#9ca3af">(Backend Only)</span></h2>
-<label>Streams</label><input type="number" id="calcStreams" value="10000" oninput="calc()">
-<label>Rand per stream (avg)</label><input type="number" id="calcRate" value="0.35" step="0.01" oninput="calc()">
-<p style="margin-top:14px">Total earnings: <b id="calcTotal">R3,500</b> • You keep (80%): <b style="color:#a855f7" id="calcYou">R2,800</b> • Ark (20%): <b id="calcArk">R700</b></p>
-</div></div></section>
-<section><div class="wrap"><div class="card"><h2 style="font-size:26px">Add A Release</h2>
-<label>Release Title</label><input id="relTitle" placeholder="e.g. New Single">
-<label>Release Date</label><input id="relDate" type="date">
-<button class="btn p" onclick="addRelease()" style="margin-top:14px">Add Release →</button>
-<div id="relList" style="margin-top:16px"></div>
-</div></div></section>
-<section><div class="wrap"><button class="btn o" onclick="logout()">Log Out</button></div></section></div>
+<div id="pg-dashboard" class="page"><div class="wrap hero"><span class="eyebrow">ARTIST BACKEND • LOGGED IN</span><h1>Welcome Back,<br><span id="dashName">Artist.</span></h1><p class="sub">Backend only. Calculator, royalties and releases live here — NOT on public site.</p>
+<div class="grid"><div class="dash"><b>Total Earnings</b><div style="font-size:32px;font-weight:900">R0</div><p class="small">80% share</p></div><div class="dash"><b>Total Streams</b><div style="font-size:32px;font-weight:900">0</div></div><div class="dash"><b>Releases</b><div style="font-size:32px;font-weight:900" id="dashReleases">0</div></div></div></div>
+<section><div class="wrap"><div class="card"><h2 style="font-size:26px">Royalty Calculator</h2><label>Streams</label><input type="number" id="calcStreams" value="10000" oninput="calc()"><label>Rand per stream</label><input type="number" id="calcRate" value="0.35" step="0.01" oninput="calc()"><p style="margin-top:14px">Total: <b id="calcTotal">R3,500</b> • You (80%): <b style="color:#a855f7" id="calcYou">R2,800</b> • Ark (20%): <b id="calcArk">R700</b></p></div></div></section>
+<section><div class="wrap"><div class="card"><h2 style="font-size:26px">Add A Release</h2><label>Release Title</label><input id="relTitle" placeholder="e.g. New Single"><label>Release Date</label><input id="relDate" type="date"><button class="purplebtn" onclick="addRelease()" style="margin-top:14px">Add Release →</button><div id="relList" style="margin-top:14px"></div></div></div></section>
+<section><div class="wrap"><button class="whitebtn" onclick="logout()">Log Out</button></div></section></div>
 
-<footer><div class="wrap"><div class="fg">
-<div><img src="logo.png" alt="ARK" onerror="this.style.display='none'" style="height:48px"><div style="font-size:22px;font-weight:900;margin-top:8px">ARK</div><p style="margin-top:8px">Awakening Real Knowledge Entertainment.<br>Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.<br><br>South Africa • Independent by design<br><br><b style="color:#fff">SAY HELLO</b><br>support@arkentertainment.co.za</p></div>
-<div><h4>EXPLORE</h4><a onclick="go('home')">Home</a><a onclick="go('distribution')">Distribution</a><a onclick="go('publishing')">Publishing</a><a onclick="go('services')">Services</a><a onclick="go('pricing')">Pricing</a><a onclick="go('about')">About</a><a onclick="go('apply')">Apply To Join</a></div>
-<div><h4>COMPANY</h4><a onclick="go('about')">About Ark</a><a onclick="openM('contactM')">Contact</a><a onclick="openM('loginM')">Artist Login</a><a onclick="go('apply')">Artist Sign Up</a></div>
-<div><h4>LEGAL</h4><a onclick="openM('termsM')">Terms</a><a onclick="openM('privacyM')">Privacy</a><a onclick="openM('cookiesM')">Cookies</a><a onclick="openM('refundsM')">Refunds</a><a onclick="openM('fraudM')">Anti-Fraud</a></div>
-</div>
-<div style="margin-top:28px"><h4 style="color:#fff;font-size:12px;letter-spacing:1px">FOLLOW THE SOUND</h4><div class="socials"><a href="https://www.instagram.com/arkentertainment_distribution" target="_blank">Instagram ↗</a><a href="https://www.facebook.com/share/1J95SZpxRh/" target="_blank">Facebook ↗</a><a href="https://x.com/arkent_dist" target="_blank">X ↗</a><a href="https://www.tiktok.com/@arkentertainment_dist" target="_blank">TikTok ↗</a><a href="https://youtube.com/@arkentertainment_distribution?si=qK3xibEauu-Fyqm3" target="_blank">YouTube ↗</a></div></div>
-<div class="big"><img src="logo.png" alt="" onerror="this.style.display='none'">ARK</div><p>© 2026 Ark Entertainment. All rights reserved. &nbsp;|&nbsp; YOUR MUSIC. YOUR MONEY. YOUR MASTERS.</p></div></footer>
+<footer><div class="wrap">
+<div><b style="font-size:13px;color:#fff">↙ SAY HELLO</b><p style="margin-top:8px">support@arkentertainment.co.za</p><div class="socials"><a href="https://www.instagram.com/arkentertainment_distribution" target="_blank">Instagram ↗</a><a href="https://www.facebook.com/share/1J95SZpxRh/" target="_blank">Facebook ↗</a><a href="https://x.com/arkent_dist" target="_blank">X ↗</a><a href="https://www.tiktok.com/@arkentertainment_dist" target="_blank">TikTok ↗</a><a href="https://youtube.com/@arkentertainment_distribution?si=qK3xibEauu-Fyqm3" target="_blank">YouTube ↗</a></div></div><br>
+<div class="fg"><div><h4>Product</h4><a onclick="showPage('distribution')">Distribution</a><a onclick="showPage('publishing')">Publishing</a><a onclick="showPage('services')">Artist & Label Services</a><a onclick="showPage('pricing')">Pricing</a><a onclick="showPage('apply')">Apply</a><a onclick="openM('loginM')">Artist login</a></div><div><h4>Company</h4><a onclick="showPage('about')">About</a><a onclick="openM('contactM')">Contact</a></div><div><h4>Legal</h4><a onclick="openM('termsM')">Terms</a><a onclick="openM('privacyM')">Privacy</a><a onclick="openM('cookiesM')">Cookies</a><a onclick="openM('refundsM')">Refunds</a><a onclick="openM('fraudM')">Anti-Fraud</a></div></div>
+<div class="biglogo"><img src="logo.png" onerror="this.style.display='none'">ARK</div>
+<p>© 2026 Ark Entertainment. All rights reserved.<br>Built for creative liberation. We erase financial barriers for indie artists &amp; labels through transparent royalties &amp; release strategy.<br><br><a onclick="openM('cookiesM')" style="cursor:pointer;text-decoration:underline">Cookie settings</a></p>
+</div></footer>
 
-<div id="loginM" class="modal"><div class="box"><span class="x" onclick="closeM('loginM')">×</span><h2>Artist Login</h2><p style="color:#9ca3af">Demo backend — use demo login for now. Real accounts come after approval.</p>
-<label>Email</label><input id="loginEmail" value="artist@ark.co.za">
-<label>Password</label><input id="loginPass" type="password" value="ark2026">
-<p class="small">Demo: <b style="color:#fff">artist@ark.co.za / ark2026</b></p>
-<button class="btn p" style="width:100%;margin-top:16px" onclick="doLogin()">Log In →</button>
-<p class="small" style="text-align:center">No account yet? <a onclick="closeM('loginM');go('apply')" style="color:#a855f7;cursor:pointer;font-weight:800">Apply To Join</a></p>
-</div></div>
-
-<div id="termsM" class="modal"><div class="box legal"><span class="x" onclick="closeM('termsM')">×</span><h2>Terms of Service</h2><p><b>Last updated: 1 December 2026</b></p><p>Ark Entertainment (“Ark”) is a South African music distribution company. Applying is free. Approved artists receive 80% of net royalties. Ark retains 20%. You keep 100% of your masters unless a separate written agreement says otherwise. No fake streams, bots, or fraud. Governed by laws of South Africa.</p></div></div>
-<div id="privacyM" class="modal"><div class="box legal"><span class="x" onclick="closeM('privacyM')">×</span><h2>Privacy Policy</h2><p>Ark respects your privacy and complies with POPIA. We collect name, stage name, email, phone, links and listener numbers to review applications and deliver services. We do not sell your info.</p></div></div>
-<div id="cookiesM" class="modal"><div class="box legal"><span class="x" onclick="closeM('cookiesM')">×</span><h2>Cookie Policy</h2><p>We use cookies to make the site work, remember preferences, and understand usage. You can block cookies in your browser.</p></div></div>
+<div id="loginM" class="modal"><div class="box"><span class="x" onclick="closeM('loginM')">×</span><h2>Artist Login</h2><p style="color:#9ca3af">Demo backend — use demo login for now.</p><label>Email</label><input id="loginEmail" value="artist@ark.co.za"><label>Password</label><input id="loginPass" type="password" value="ark2026"><p class="small">Demo: <b style="color:#fff">artist@ark.co.za / ark2026</b></p><button class="purplebtn" style="width:100%;justify-content:center;margin-top:16px" onclick="doLogin()">Log In →</button><p class="small" style="text-align:center">No account? <a onclick="closeM('loginM');showPage('apply')" style="color:#a855f7;cursor:pointer;font-weight:800">Apply To Join</a></p></div></div>
+<div id="termsM" class="modal"><div class="box legal"><span class="x" onclick="closeM('termsM')">×</span><h2>Terms of Service</h2><p>Ark Entertainment is a South African music distribution company. Applying is free. Approved artists receive 80% of net royalties. Ark retains 20%. You keep 100% of masters unless separate written agreement says otherwise. No fake streams, bots, or fraud. Governed by laws of South Africa.</p></div></div>
+<div id="privacyM" class="modal"><div class="box legal"><span class="x" onclick="closeM('privacyM')">×</span><h2>Privacy Policy</h2><p>Ark complies with POPIA. We collect name, stage name, email, phone, links and listener numbers to review applications and deliver services. We do not sell your info.</p></div></div>
+<div id="cookiesM" class="modal"><div class="box legal"><span class="x" onclick="closeM('cookiesM')">×</span><h2>Cookie Policy</h2><p>We use cookies to make site work, remember preferences, and understand usage.</p></div></div>
 <div id="refundsM" class="modal"><div class="box legal"><span class="x" onclick="closeM('refundsM')">×</span><h2>Refund Policy</h2><p>Applying is free — nothing to refund. Future paid services refundable within 14 days if not used.</p></div></div>
 <div id="fraudM" class="modal"><div class="box legal"><span class="x" onclick="closeM('fraudM')">×</span><h2>Anti-Fraud Policy</h2><p>Zero tolerance. No fake streams, bots, fake followers, or uploading music you do not own.</p></div></div>
-<div id="contactM" class="modal"><div class="box"><span class="x" onclick="closeM('contactM')">×</span><h2>Contact Ark</h2><p style="color:#d1d5db">Email: support@arkentertainment.co.za<br>We reply within 2-3 working days.</p></div></div>
+<div id="contactM" class="modal"><div class="box"><span class="x" onclick="closeM('contactM')">×</span><h2>Contact Ark</h2><p>Email: support@arkentertainment.co.za<br>We reply within 2-3 working days.</p></div></div>
 
 <script>
-// TICKER - build once, duplicate for seamless loop
-var dsps=['Spotify','Apple Music','Boomplay','TikTok','YouTube Music','Deezer','Tidal','Audiomack','Amazon Music','Pandora','iHeartRadio','Napster'];
-var html=''; dsps.forEach(function(d){html+='<span><i>●</i>'+d+'</span>'});
-document.getElementById('ticker').innerHTML=html+html;
-function go(p){document.querySelectorAll('.page').forEach(e=>e.classList.remove('active'));document.getElementById('pg-'+p).classList.add('active');document.querySelectorAll('nav a').forEach(e=>e.classList.remove('on'));var n=document.getElementById('n-'+p);if(n)n.classList.add('on');window.scrollTo(0,0)}
+var dsps=['Spotify','Apple Music','Boomplay','TikTok','YouTube Music','Deezer','Tidal','Audiomack','Amazon Music','Pandora'];
+var h='';dsps.forEach(function(d){h+='<span><i>●</i>'+d+'</span>'});document.getElementById('ticker').innerHTML=h+h;
+function showPage(p){document.querySelectorAll('.page').forEach(e=>e.classList.remove('active'));document.getElementById('pg-'+p).classList.add('active');window.scrollTo(0,0)}
+function toggleMenu(o){document.getElementById('menu').classList.toggle('open',o)}
+function goMenu(p){toggleMenu(false);showPage(p)}
 function openM(id){document.getElementById(id).style.display='block';document.body.style.overflow='hidden'}
 function closeM(id){document.getElementById(id).style.display='none';document.body.style.overflow='auto'}
 function setT(t){document.getElementById('appType').value=t;document.getElementById('bA').classList.toggle('on',t==='Artist');document.getElementById('bL').classList.toggle('on',t==='Label');document.getElementById('labelF').style.display=t==='Label'?'block':'none'}
-function calc(){var s=parseFloat(document.getElementById('calcStreams').value||0);var r=parseFloat(document.getElementById('calcRate').value||0);var total=s*r;document.getElementById('calcTotal').textContent='R'+total.toFixed(2);document.getElementById('calcYou').textContent='R'+(total*0.8).toFixed(2);document.getElementById('calcArk').textContent='R'+(total*0.2).toFixed(2)}
-function doLogin(){var em=document.getElementById('loginEmail').value;if(!em){alert('Enter email');return}localStorage.setItem('ark_user',em);document.getElementById('dashName').textContent=em.split('@')[0]+'.';document.getElementById('n-dashboard').style.display='block';document.getElementById('loginBtn').textContent='Dashboard';closeM('loginM');go('dashboard');loadReleases();calc()}
-function logout(){localStorage.removeItem('ark_user');document.getElementById('n-dashboard').style.display='none';document.getElementById('loginBtn').textContent='Log in';go('home')}
-function addRelease(){
+function calc(){var s=parseFloat(document.getElementById('calcStreams').value||0);var r=parseFloat(document.getElementById('calcRate').value||0);var tot=s*r;document.getElementById('calcTotal').textContent='R'+tot.toFixed(2);document.getElementById('calcYou').textContent='R'+(tot*0.8).toFixed(2);document.getElementById('calcArk').textContent='R'+(tot*0.2).toFixed(2)}
+function doLogin(){var em=document.getElementById('loginEmail').value;if(!em)return alert('Enter email');localStorage.setItem('ark_user',em);document.getElementById('dashName').textContent=em.split('@')[0]+'.';closeM('loginM');showPage('dashboard');loadReleases();calc()}
+function logout(){localStorage.removeItem('ark_user');showPage('home')}
+function addRelease(){var t=document.getElementById('relTitle').value;var d=document.getElementById('relDate').value;if(!t)return alert('Enter title');var l=JSON.parse(localStorage.getItem('ark_releases')||'[]');l.push(t+' • '+(d||'TBA'));localStorage.setItem('ark_releases',JSON.stringify(l));document.getElementById('relTitle').value='';loadReleases()}
+function loadReleases(){var l=JSON.parse(localStorage.getItem('ark_releases')||'[]');document.getElementById('dashReleases').textContent=l.length;document.getElementById('relList').innerHTML=l.length?l.map(function(r){return '<div style="background:#000;border:1px solid #333;border-radius:10px;padding:12px;margin-top:8px">🎵 '+r+'</div>'}).join(''):'<p class="small">No releases yet.</p>'}
+document.getElementById('applyForm').addEventListener('submit',function(e){e.preventDefault();var t=document.getElementById('appType').value;var b='NEW ARK APPLICATION%0A%0AApplying as: '+t+'%0AStage Name: '+encodeURIComponent(document.getElementById('f_stage').value)+'%0AReal Name: '+encodeURIComponent(document.getElementById('f_real').value)+'%0AEmail: '+encodeURIComponent(document.getElementById('f_email').value)+'%0AContact: '+encodeURIComponent(document.getElementById('f_phone').value)+'%0ASocial: '+encodeURIComponent(document.getElementById('f_social').value)+'%0ASpotify/YouTube: '+encodeURIComponent(document.getElementById('f_music').value)+'%0AListeners: '+encodeURIComponent(document.getElementById('f_list').value);if(t==='Label'){b+='%0ALabel: '+encodeURIComponent(document.getElementById('f_labelname').value)+'%0AArtists: '+encodeURIComponent(document.getElementById('f_count').value)+'%0ATop Artist: '+encodeURIComponent(document.getElementById('f_top').value)}b+='%0AMessage: '+encodeURIComponent(document.getElementById('f_msg').value);document.getElementById('applyDone').style.display='block';window.location.href='mailto:support@arkentertainment.co.za?subject='+encodeURIComponent('New Ark Application - '+document.getElementById('f_stage').value)+'&body='+b;});
+window.onclick=function(e){if(e.target.classList.contains('modal')){e.target.style.display='none';document.body.style.overflow='auto'}};calc();
+</script></body></html>
